@@ -1,4 +1,4 @@
-#EMA Science fair project - Abhinav Deepak
+#TheUniversalAnalyzer - Abhinav Deepak
 import io
 import time
 import warnings
