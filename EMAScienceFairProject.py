@@ -30,7 +30,7 @@ def find_date_columns(df, threshold=0.8):
 
 st.set_page_config(page_title="Universal CSV Data Analytics Engine - Abhinav D", page_icon="📊", layout="wide")
 st.title("Universal CSV Data Analytics Engine")
-st.header("For the EMA 2026 Science Fair - By: Abhinav Deepak")
+st.header("By: Abhinav Deepak")
 st.divider()
 st.write("What the app does is it takes a dataset YOU input, and returns a few graphs, helping you analyze it.")
 st.caption("Data is NOT saved by the website - upload anything you need")
